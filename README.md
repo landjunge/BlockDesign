@@ -86,7 +86,7 @@ npm run browser
 BD_TEST_URL=http://127.0.0.1:5191 npm run browser:zoom
 ```
 
-Chrome und Playwright stammen aus der vorhandenen ThreadDesk-Installation. Echte KI-Tests benötigen laufendes Ollama. Negative Rückgabe-/Transportfixtures sind ausdrücklich markiert; Speicherfehler werden zusätzlich durch tatsächlich verweigerte Dateischreibrechte geprüft. Neue Browserbelege bleiben unter `.runtime/` lokal und Git-ignoriert. [Modul-/Speichervertrag](docs/architecture.md), [Abnahme](docs/acceptance/REPORT.md).
+Chrome und Playwright stammen aus der vorhandenen ThreadDesk-Installation. Echte KI-Tests benötigen laufendes Ollama. Negative Rückgabe-/Transportfixtures sind ausdrücklich markiert; Speicherfehler werden zusätzlich durch tatsächlich verweigerte Dateischreibrechte geprüft. Neue Browserbelege bleiben unter `.runtime/` lokal und Git-ignoriert. [Modul-/Speichervertrag](docs/architecture.md), [Abnahme](docs/acceptance/REPORT.md), [UI-Schema / UI schema](docs/UI-SCHEMA.md).
 
 Maßgebliche Konzepte ausschließlich im bestehenden Ordner `/Users/landjunge/.threaddesk/Zukunftsvisionen/Ideen/Block Designer/`. `docs/concept` wird automatisch daraus gesichert und nicht unabhängig gepflegt.
 
