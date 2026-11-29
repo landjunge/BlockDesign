@@ -2,6 +2,8 @@
 
 Der maßgebliche Plan bleibt `BD Pre-Plan.md` im vorhandenen Konzeptordner. Dies dokumentiert die implementierten Schnittstellen. Die Architektur von 0.1 bleibt im Git-Verlauf erhalten.
 
+Bei Änderungen an Layout, Navigation, Bedienelementen, Auswahl oder Fokus das [UI-Schema](UI-SCHEMA.md) im selben PR aktualisieren.
+
 `./start.command` startet ES-Module ohne Framework/Buildschritt über einen Loopback-Host auf 127.0.0.1:5190. Python 3.12 und der vorhandene ThreadDesk-Checkout `/Users/landjunge/threaddesk-worktrees/ordinal-lock/src` (`3b6f3fa`) sind Laufzeitvoraussetzungen. `--setup` aktualisiert die eigene Modulbindung. `module.json` behält die stabile Modul-ID `block-designer`; eigene Rechte: Whiteboard lesen/anhängen, eigener Projektspeicher über `projects:write`, lokaler Ollama-Connector. Keine fremden Datenbankrechte, kein zweiter Orchestrator. Whiteboard-Thread und historische technische IDs bleiben erhalten.
 
 | Modul | Zuständigkeit / Erweiterungspunkt |
