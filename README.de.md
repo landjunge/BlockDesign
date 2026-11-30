@@ -36,8 +36,39 @@
 <p align="center"><a href="https://github.com/landjunge/BlockDesign/archive/refs/heads/main.zip">Quellcode herunterladen / Download source ZIP</a></p>
 <!-- AUTO-DOWNLOADS:END -->
 
-Die fünf vorgesehenen Installer sind noch nicht als geprüfte Installationsdateien nachgewiesen. Die grauen Felder sind keine Download-Links.
+<p align="center"><strong>BlockDesigner · 0.2.0</strong></p>
 
-Die ausführliche deutsch- und englischsprachige Projektdokumentation steht in der [Haupt-README](README.md). Die Quellcode-Datei ist kein nativer Installer.
+## Nutzen
 
-[UI-Schema](docs/UI-SCHEMA.md)
+BlockDesigner ist ein lokaler Browsereditor für Boxen und Entwürfe. MySpace enthält Projekte und Historie, der Workspace den bearbeitbaren Entwurf und der KI-Space das Gespräch. Der Editor hat drei Bearbeitungsebenen und speichert Projekte und Historie auf dem lokalen Datenträger.
+
+## Funktionen und Stand
+
+| Stand | Umfang |
+| --- | --- |
+| Im Quellcode verfügbar | Lokale Projekte mit Ebenen, Auswahl, Rückgängig/Wiederholen und früheren Ständen bearbeiten. PNG-Referenzen zuordnen oder statische HTML-IDs erfassen. H öffnet die Tastaturhilfe. |
+| Experimentell | Lokale KI nutzt eine ausdrücklich eingerichtete ThreadDesk-/Ollama-Verbindung. Der separate Codeauftrag braucht ein Betreiberprofil und unterscheidet Übergabe, Start und Bewertung. |
+| Geplant | Mikrofon, Webseitenexport, Symbolbibliothek und externe Backups. Die lokale Historie liegt auf demselben Datenträger. |
+
+## Downloads
+
+Der Tag **0.2.0** bezeichnet den Quellstand. Auf GitHub gibt es derzeit keinen veröffentlichten Installer. Das Quellcode-ZIP oben enthält den Browsereditor.
+
+## Installation
+
+Benötigt werden Python 3.12 und ein kompatibler lokaler ThreadDesk-Modulhost. Im Quellordner ausführen:
+
+```sh
+./start.command --check
+./start.command
+```
+
+`http://127.0.0.1:5190` öffnen und das Terminal geöffnet lassen. Strg+C beendet diesen Server. Editor und lokale Projekte bleiben bedienbar, wenn die optionale KI-Verbindung fehlt. [Einstieg und geprüfter Umfang](docs/acceptance/USER-START-20261019.md)
+
+## Dokumentation
+
+[UI-Schema](docs/UI-SCHEMA.md) · [Architektur](docs/architecture.md) · [Betreiberprofil](docs/WORKFLOW-PROFILE.md) · [Prüfbelege](docs/acceptance/REPORT.md) · [Technische und historische Referenz](docs/README-REFERENCE-20261130.md)
+
+## Lizenz
+
+Es gilt die [Netzwerkpunkt Personal Use License 1.0](LICENSE).
