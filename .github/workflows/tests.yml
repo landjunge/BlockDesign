@@ -1,0 +1,70 @@
+name: Tests
+
+# Deterministic unit tests only. The browser acceptance in docs/acceptance/
+# needs a real Chrome profile plus local Ollama and stays a manual check.
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  node:
+    name: Node tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run core and design tests
+        run: npm test
+
+  python:
+    name: Python tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # The existing ThreadDesk host is a runtime prerequisite and is public.
+      # Pin the commit documented in docs/architecture.md so the job does not
+      # silently follow a moving branch.
+      - name: Check out ThreadDesk host
+        uses: actions/checkout@v4
+        with:
+          repository: landjunge/threaddesk
+          ref: 3b6f3fac0efb251a2eb218da52b314bea8f89133
+          path: .threaddesk-host
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Node runs the optional descriptor contract check.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install test tools
+        run: python -m pip install --disable-pip-version-check "pytest>=7" "jsonschema>=4"
+
+      - name: Run unit tests
+        env:
+          BD_THREADDESK_SOURCE: ${{ github.workspace }}/.threaddesk-host/src
+        run: |
+          python -m pytest -q \
+            tests/adapter_test.py \
+            tests/project_store_test.py \
+            tests/host_contract_test.py \
+            tests/startup_test.py \
+            tests/design_source_test.py \
+            tests/design_schema_test.py
