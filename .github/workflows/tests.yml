@@ -21,8 +21,8 @@ jobs:
     name: Node tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
       - name: Run core and design tests
@@ -32,25 +32,25 @@ jobs:
     name: Python tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # The existing ThreadDesk host is a runtime prerequisite and is public.
       # Pin the commit documented in docs/architecture.md so the job does not
       # silently follow a moving branch.
       - name: Check out ThreadDesk host
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: landjunge/threaddesk
           ref: 3b6f3fac0efb251a2eb218da52b314bea8f89133
           path: .threaddesk-host
           fetch-depth: 0
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
       # Node runs the optional descriptor contract check.
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
 
