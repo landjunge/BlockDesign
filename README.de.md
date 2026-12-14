@@ -38,6 +38,12 @@
 <p align="center"><a href="https://github.com/landjunge/BlockDesign/archive/refs/heads/main.zip">Quellcode herunterladen / Download source ZIP</a></p>
 <!-- AUTO-DOWNLOADS:END -->
 
+### So startest du
+
+**BlockDesign läuft im Browser.** Der Download oben enthält den Quellcode. Ein fertiges Installationspaket gibt es noch nicht.
+
+Ist alles [eingerichtet](#installation), starte **start.command** und öffne [BlockDesign auf diesem Computer](http://127.0.0.1:5190). Lass das Startfenster geöffnet. Sobald du den Editor siehst, kannst du auch ohne KI arbeiten.
+
 <p align="center"><strong>BlockDesigner · 0.2.0</strong></p>
 
 ## Nutzen
@@ -54,9 +60,14 @@ BlockDesigner ist ein lokaler Browsereditor für Boxen und Entwürfe. MySpace en
 
 **Entwurf im Team besprechen.** Gib bei der Übergabe Projekt, gespeicherten Stand, Ebene und gewünschte Änderung an. Der lokale Stand bleibt auf diesem Rechner. Ein Projektverweis allein überträgt den Entwurf nicht auf einen Server.
 
+<details>
+<summary>Hinweise zu Downloads und Einrichtung</summary>
+
 ## Downloads
 
 Der Tag **0.2.0** bezeichnet den Quellstand. Auf GitHub gibt es derzeit keinen veröffentlichten Installer. Das Quellcode-ZIP oben enthält den Browsereditor.
+
+</details>
 
 ## Installation
 

@@ -38,6 +38,12 @@
 <p align="center"><a href="https://github.com/landjunge/BlockDesign/archive/refs/heads/main.zip">Quellcode herunterladen / Download source ZIP</a></p>
 <!-- AUTO-DOWNLOADS:END -->
 
+### How to get started
+
+**BlockDesign runs in your browser.** The download above contains source code. A ready-to-use installer is not available yet.
+
+Once [setup](#installation) is complete, run **start.command** and open [BlockDesign on this computer](http://127.0.0.1:5190). Keep the startup window open. When the editor appears, you can work without an AI connection.
+
 <p align="center"><strong>BlockDesigner · 0.2.0</strong></p>
 
 ## What BlockDesign does
@@ -54,9 +60,14 @@ BlockDesigner is a local browser editor for arranging boxes and sketches. MySpac
 
 **Sharing a design with the team.** Identify the project and snapshot you want reviewed. Include the relevant layer and the change you expect in the handoff. The local snapshot stays on this computer. A project reference alone does not transfer the design to a server.
 
+<details>
+<summary>Download and setup details</summary>
+
 ## Downloads
 
 The **0.2.0** tag identifies source code. GitHub currently has no published installer. The source ZIP above contains the browser editor.
+
+</details>
 
 ## Installation
 
