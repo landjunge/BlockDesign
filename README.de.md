@@ -1,3 +1,5 @@
+<!-- readme-header-v1: Kopf nach ThreadDesk docs/contracts/readme-header-v1.md. Nicht von Hand umgestalten; scripts/readme_header.py apply/check verwenden. -->
+
 <!-- README-LANGUAGES -->
 <p align="center"><a href="README.md">English</a> &nbsp;|&nbsp; <strong>Deutsch</strong></p>
 
@@ -6,15 +8,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/landjunge/KiraBridge#readme" title="KiraBridge"><img src="assets/readme/normalized/KiraBridge-small.svg" alt="KiraBridge" width="48" height="48"></a>
+  <a href="https://github.com/landjunge/KiraBridge/blob/main/README.de.md" title="KiraBridge"><img src="assets/readme/normalized/KiraBridge-small.svg" alt="KiraBridge" width="48" height="48"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/ThreadDesk#readme" title="ThreadDesk"><img src="assets/readme/normalized/ThreadDesk-small.svg" alt="ThreadDesk" width="48" height="48"></a>
+  <a href="https://github.com/landjunge/ThreadDesk/blob/main/README.de.md" title="ThreadDesk"><img src="assets/readme/normalized/ThreadDesk-small.svg" alt="ThreadDesk" width="48" height="48"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/4AllPass#readme" title="4AllPass"><img src="assets/readme/normalized/4AllPass-small.svg" alt="4AllPass" width="48" height="48"></a>
+  <a href="https://github.com/landjunge/4AllPass/blob/main/README.de.md" title="4AllPass"><img src="assets/readme/normalized/4AllPass-small.svg" alt="4AllPass" width="48" height="48"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/TollGate#readme" title="TollGate"><img src="assets/readme/normalized/TollGate-small.svg" alt="TollGate" width="48" height="48"></a>
+  <a href="https://github.com/landjunge/TollGate/blob/main/README.de.md" title="TollGate"><img src="assets/readme/normalized/TollGate-small.svg" alt="TollGate" width="48" height="48"></a>
   &nbsp;
-  <a href="https://github.com/landjunge/AgentAuthority#readme" title="Agent Authority"><img src="assets/readme/normalized/Agent-Authority-small.svg" alt="Agent Authority" width="48" height="48"></a>
+  <a href="https://github.com/landjunge/AgentAuthority/blob/master/README.de.md" title="Agent Authority"><img src="assets/readme/normalized/Agent-Authority-small.svg" alt="Agent Authority" width="48" height="48"></a>
   &nbsp;
   <a href="https://github.com/landjunge/KirOS/blob/main/README.de.md" title="KirOS"><img src="assets/readme/normalized/KirOS-small.svg" alt="KirOS" width="48" height="48"></a>
 </p>
@@ -49,6 +51,8 @@ BlockDesigner ist ein lokaler Browsereditor für Boxen und Entwürfe. MySpace en
 | Im Quellcode verfügbar | Lokale Projekte mit Ebenen, Auswahl, Rückgängig/Wiederholen und früheren Ständen bearbeiten. PNG-Referenzen zuordnen oder statische HTML-IDs erfassen. H öffnet die Tastaturhilfe. |
 | Experimentell | Lokale KI nutzt eine ausdrücklich eingerichtete ThreadDesk-/Ollama-Verbindung. Der separate Codeauftrag braucht ein Betreiberprofil und unterscheidet Übergabe, Start und Bewertung. |
 | Geplant | Mikrofon, Webseitenexport, Symbolbibliothek und externe Backups. Die lokale Historie liegt auf demselben Datenträger. |
+
+**Entwurf im Team besprechen.** Gib bei der Übergabe Projekt, gespeicherten Stand, Ebene und gewünschte Änderung an. Der lokale Stand bleibt auf diesem Rechner. Ein Projektverweis allein überträgt den Entwurf nicht auf einen Server.
 
 ## Downloads
 

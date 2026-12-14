@@ -52,6 +52,8 @@ BlockDesigner is a local browser editor for arranging boxes and sketches. MySpac
 | Experimental | Local AI uses an explicitly configured ThreadDesk/Ollama connection. A separate coding workflow uses an operator profile and distinguishes issuing, starting and reviewing a task. |
 | Planned | Microphone input, website export, a symbol library and external backups. Local history lives on the same disk. |
 
+**Sharing a design with the team.** Identify the project and snapshot you want reviewed. Include the relevant layer and the change you expect in the handoff. The local snapshot stays on this computer. A project reference alone does not transfer the design to a server.
+
 ## Downloads
 
 The **0.2.0** tag identifies source code. GitHub currently has no published installer. The source ZIP above contains the browser editor.
