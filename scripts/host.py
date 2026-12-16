@@ -3,6 +3,7 @@ import json
 import os
 from pathlib import Path
 import sys
+from family_paths import binding_file
 
 PROJECT = Path(__file__).resolve().parents[1]
 SOURCE = Path(os.environ.get('BD_THREADDESK_SOURCE', str(Path.home()/'threaddesk-worktrees/ordinal-lock/src'))).expanduser()
@@ -25,7 +26,7 @@ class Host:
         if installed.manifest.to_dict()!=self.manifest.to_dict():
             # Registry preserves disabled state and enforces new approvals.
             self.registry.update(self.manifest)
-        self.binding = binding or PROJECT/'.runtime/binding.json'
+        self.binding = binding or binding_file(PROJECT)
         if not self.binding.exists():
             raise RuntimeError('Hostanschluss fehlt: ./start.command --setup ausführen.')
         data = json.loads(self.binding.read_text())
@@ -59,8 +60,8 @@ def setup():
         registry.update(manifest)
     if not registry.get(manifest.id).enabled:
         raise RuntimeError('Modul ist deaktiviert / module disabled; bestehende Modulfreigabe explizit ändern, Setup reaktiviert sie nicht.')
-    binding = PROJECT/'.runtime/binding.json'
-    binding.parent.mkdir(exist_ok=True)
+    binding = binding_file(PROJECT)
+    binding.parent.mkdir(parents=True, exist_ok=True)
     if not binding.exists():
         service = ThreadService(store=store)
         previous = store.get_current_id()

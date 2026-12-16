@@ -154,7 +154,8 @@ def main(argv=None):
     server=ThreadingHTTPServer(('127.0.0.1',a.port),partial(Handler,directory=str(PROJECT)))
     server.host=Host()
     server.adapter=AIAdapter(server.host)
-    project_root=Path(os.environ.get('BD_PROJECT_ROOT',str(Path.home()/'Library/Application Support/BlockDesigner')))
+    from family_paths import project_directory
+    project_root=project_directory()
     if 'BD_PROJECT_ROOT' not in os.environ:
         server.host.context(lambda c:c.write_own_record('projects:write','project-storage',{'format':FORMAT,'root':str(project_root)}),'projects:write')
     else:server.host.context(lambda c:c.read_own_data(),'projects:write')

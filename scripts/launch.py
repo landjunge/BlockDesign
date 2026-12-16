@@ -8,6 +8,7 @@ import json
 import os
 import re
 import sys
+from family_paths import binding_file
 from pathlib import Path
 
 sys.dont_write_bytecode = True
@@ -29,7 +30,7 @@ def readiness(workflow_profile=None):
     whiteboard = Path(
         os.environ.get("BD_WHITEBOARD_ROOT", str(Path.home() / ".threaddesk"))
     ).expanduser()
-    binding = PROJECT / ".runtime/binding.json"
+    binding = binding_file(PROJECT)
     checks = [
         {
             "name": "python",
