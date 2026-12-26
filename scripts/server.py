@@ -13,6 +13,7 @@ from host import Host, PROJECT
 from ai_adapter import AIAdapter, ContractError
 from design_workflow import DesignWorkflow
 from workflow_profile import load_workflow_profile, WorkflowProfileError
+from story_marker import chapter_request
 from static_assets import read_asset, AssetUnavailable
 
 class Handler(SimpleHTTPRequestHandler):
@@ -85,6 +86,9 @@ class Handler(SimpleHTTPRequestHandler):
         if origin and origin not in {f'http://127.0.0.1:{self.server.server_port}',f'http://localhost:{self.server.server_port}'}:
             self.reply({'error':'originRejected'},403);return
         path=urlparse(self.path).path
+        if path=='/api/story-chapter':
+            chapter_request(self,'blockdesign','kams')
+            return
         if path=='/api/design/workflows':
             try:
                 length=int(self.headers.get('Content-Length','0'))
@@ -139,7 +143,7 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_response(status);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(raw)));self.end_headers();self.wfile.write(raw)
     def end_headers(self):
         self.send_header('X-Content-Type-Options','nosniff')
-        self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-ancestors 'none'")
+        self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com/landjunge/KirasShowbox/main/stories/blockdesign/; frame-ancestors 'none'")
         super().end_headers()
     def log_message(self, fmt, *args):
         # No request payloads or user instructions in console logs.

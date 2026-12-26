@@ -4,6 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BlockDesigner</title>
   <link rel="stylesheet" href="/styles/networkpunkt.css"><link rel="stylesheet" href="/styles/blockdesigner.css">
+<link rel="stylesheet" href="/styles/family-story.css">
 </head>
 <body class="np-ui np-scroll">
 <div class="app np-desktop">
@@ -21,7 +22,8 @@
   </header>
   <main class="spaces">
     <aside id="myspace" class="side np-scroll" tabindex="0" aria-label="MySpace">
-      <h2 data-i18n="myspace"></h2><p class="np-meta" data-i18n="myHint"></p><div id="retained"></div>
+      <details class="fs-intro" data-story="blockdesign"><summary>Family · Einführung</summary><div></div></details>
+    <h2 data-i18n="myspace"></h2><p class="np-meta" data-i18n="myHint"></p><div id="retained"></div>
       <div id="projects-panel"></div><button id="history" class="np-button" data-i18n="history"></button><p id="storage-status" role="status" aria-live="polite" class="np-meta"></p>
       <details class="np-disclosure" id="source-panel"><summary data-i18n="designImport"></summary>
         <p class="np-meta" data-i18n="designImportHint"></p>
@@ -55,6 +57,7 @@
 
     </section>
     <aside id="ai-space" class="side np-scroll" tabindex="0" aria-label="KI-Space / AI-Space">
+      <details class="fs-intro" data-answer><summary>Family · Einführung</summary><div></div></details>
       <h2 data-i18n="aiSpace"></h2><p id="connection" role="status" class="np-meta"></p>
       <form id="ai-form"><p id="reply-context" class="np-meta" role="status" hidden></p><label class="np-field"><span data-i18n="order"></span><textarea rows="1" id="order" maxlength="1000" data-placeholder="orderPlaceholder"></textarea></label><button id="send" type="submit" class="np-button" data-variant="primary" data-i18n="send"></button></form>
       <div id="tasks"></div>
@@ -85,4 +88,5 @@
 </dialog>
 <dialog id="history-dialog" class="np-scroll" aria-labelledby="history-title"><h2 id="history-title" data-i18n="history"></h2><p data-i18n="backupLimit"></p><div id="history-list" class="np-scroll" tabindex="0" aria-label="Snapshots"></div><div id="history-inspect" tabindex="0" class="np-scroll"></div><button id="close-history" class="np-button" data-i18n="close"></button></dialog>
 <script type="module" src="/src/app.js"></script>
+<script type="module" src="/src/family-story.js"></script>
 </body></html>
