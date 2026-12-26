@@ -1,0 +1,36 @@
+{
+  "schema": "kirabridge-family-icon-colors-v1",
+  "approved": "2026-12-26",
+  "canonical": "https://github.com/landjunge/KiraBridge-Family/blob/main/docs/design/ICON-COLORS.json",
+  "design": "https://github.com/landjunge/KiraBridge-Family/blob/main/docs/ICON-DESIGN.md",
+  "rule": "Use these exact values for new assets; existing approved core raster icons and wordmarks remain authoritative and unchanged. Do not silently substitute or infer colors from names.",
+  "commonWordmark": {
+    "darkNeutral": "#ffffff",
+    "lightNeutral": "#17191f",
+    "lightAccentOutline": "#17191f"
+  },
+  "companionCommon": {
+    "background": "#060606",
+    "wireframe": "#e9e9e9",
+    "wireframeOpacity": 0.76,
+    "firstMonogramFill": "#fafafa",
+    "firstMonogramOutline": "product.iconAccent",
+    "secondMonogramFill": "product.iconAccent",
+    "secondMonogramOutline": "#ffffff",
+    "frameColor": "product.frameColor",
+    "secondaryFrameOpacity": 0.65,
+    "shadow": "#000000",
+    "shadowOpacity": 0.75
+  },
+  "product": {
+    "name": "BlockDesign",
+    "repository": "BlockDesign",
+    "line": "companion",
+    "iconAccent": "#ecc443",
+    "frameColor": "#ecc443",
+    "monogramAccent": "#ecc443",
+    "existingWordmarkAccent": "#ebc33f",
+    "originalIconBrandAccent": "#ebc33f",
+    "iconMaster": "assets/icons/addons/BlockDesign.svg"
+  }
+}
