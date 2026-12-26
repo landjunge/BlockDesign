@@ -8,7 +8,10 @@
 <body class="np-ui np-scroll">
 <div class="app np-desktop">
   <header class="topbar np-scroll" aria-label="BlockDesigner Header" tabindex="0">
-    <h1>Block<span class="brand">Designer</span></h1>
+    <div class="family-identity">
+      <h1>Block<span class="brand">Designer</span></h1>
+      <span class="family-version"><!-- module-version --></span>
+    </div>
     <button class="np-button" id="toggle-myspace" aria-controls="myspace" data-i18n="myspace"></button>
     <div id="layers" class="header-group" role="group" aria-label="Ebenen / Layers"><button class="np-button" data-layer="1">1</button><button class="np-button" data-layer="2">2</button><button class="np-button" data-layer="3">3</button></div>
     <div class="header-group" role="group" aria-label="Ansicht / View"><button class="np-button" data-view="structure" data-i18n="structure"></button><button class="np-button" data-view="design" data-i18n="design"></button></div>
@@ -17,7 +20,7 @@
     <button id="undo" class="np-button" aria-label="Rückgängig">↶</button><button id="redo" class="np-button" aria-label="Wiederholen">↷</button>
     <nav class="header-group" aria-label="Sprache / Language"><button class="np-button" data-language="de">DE</button><button class="np-button" data-language="en">EN</button></nav>
     <button class="np-button" id="help">H · ?</button><button class="np-button" id="toggle-ai-space" aria-controls="ai-space" data-i18n="aiSpace"></button>
-    <button id="retry-save" class="np-button" data-i18n="retrySave" hidden></button><span id="save-indicator" class="np-meta" role="status" aria-live="polite"></span><span class="version sr-only">v0.2.0</span>
+    <button id="retry-save" class="np-button" data-i18n="retrySave" hidden></button><span id="save-indicator" class="np-meta" role="status" aria-live="polite"></span>
   </header>
   <main class="spaces">
     <aside id="myspace" class="side np-scroll" tabindex="0" aria-label="MySpace">

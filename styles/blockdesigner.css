@@ -4,7 +4,17 @@ h1,h2,p { margin: 0 0 12px; }
 .topbar { min-height: 72px; display: flex; align-items: center; gap: 16px; padding: 16px; border-bottom: 1px solid var(--np-divider); }
 .topbar h1, .topbar p { margin: 0; }
 .brand { color: #42a5f5; }
-.version { margin-left: auto; }
+.family-identity {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+}
+.family-identity .family-version {
+  font: 400 11px/14px system-ui, sans-serif;
+  color: color-mix(in srgb, currentColor 77%, transparent);
+  white-space: nowrap;
+}
 .spaces { flex: 1; display: grid; grid-template-columns: 216px minmax(600px, 1fr) 332px; min-height: 0; }
 .side { padding: 16px; min-height: 0; overflow-wrap: anywhere; }
 .side:first-child { border-right: 1px solid var(--np-divider); }
@@ -70,7 +80,8 @@ dialog::backdrop { background: #0009; }
 /* Compact composition keeps the shared control height and token vocabulary. */
 .app.np-desktop { min-width: 0; min-height: 0; height: 100dvh; }
 .topbar { min-height: 56px; flex: 0 0 auto; padding: var(--np-space-2); gap: var(--np-space-2); flex-wrap: wrap; align-content: start; max-height: 40vh; }
-.topbar h1 { font-size: var(--np-heading); margin-right: var(--np-space-2); }
+.topbar h1 { font-size: var(--np-heading); }
+.topbar .family-identity { margin-right: var(--np-space-2); }
 .header-group { display:flex; gap:var(--np-space-1); align-items:center; flex-shrink:0; }
 .topbar .np-button { padding-inline:var(--np-space-2); }
 .topbar .zoom { width:80px; }

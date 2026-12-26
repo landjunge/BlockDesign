@@ -2,6 +2,7 @@
 import argparse
 import asyncio
 from functools import partial
+from html import escape
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
@@ -68,6 +69,9 @@ class Handler(SimpleHTTPRequestHandler):
     def static_response(self, path, head_only=False):
         try:raw, modified=read_asset(PROJECT,path)
         except AssetUnavailable:self.send_error(404);return
+        if path in ('/', '/index.html'):
+            version = escape(self.server.host.manifest.version)
+            raw = raw.replace(b'<!-- module-version -->', ('v' + version).encode())
         self.send_response(200)
         self.send_header('Content-Type',self.guess_type('index.html' if path=='/' else path))
         self.send_header('Content-Length',str(len(raw)))

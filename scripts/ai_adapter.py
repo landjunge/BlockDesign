@@ -253,7 +253,7 @@ class AIAdapter:
         status['model']=selected
         self.host.context(lambda c:c.read_whiteboard(self.host.thread_id))
         return {'ok':status['enabled'] and status['ollama_ok'] and status['model'] in status['models'],
-                'model':status['model'],'thread_id':self.host.thread_id,'version':'0.2.0','busy':any(j['status'] in ['waiting','claimed','running'] for j in self.jobs.values())}
+                'model':status['model'],'thread_id':self.host.thread_id,'version':self.host.manifest.version,'busy':any(j['status'] in ['waiting','claimed','running'] for j in self.jobs.values())}
     def save(self,job):
         path=self.folder/(job['task_id']+'.json');temp=path.with_suffix('.tmp');temp.write_text(json.dumps(job,ensure_ascii=False));temp.chmod(0o600);temp.replace(path)
     def public(self,job):return {k:deepcopy(v) for k,v in job.items() if k not in {'packet','raw_response','raw_intent'}}
